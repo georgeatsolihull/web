@@ -9,6 +9,5 @@
 
 <Footer copyright="© 2026 George Hotten">
     <a href="https://github.com/georgeatsolihull/">github</a> &middot;
-    <a href="https://george.hotten.uk">me</a> &middot;
-    <a href="https://hottentechnology.com">hottentechnology.com</a>
+    <a href="https://george.hotten.uk">me</a>
 </Footer>
